@@ -4,14 +4,14 @@
 ## **_QUESTIONS AND ANSWERS:_**
 |**SL.NO**|**QUESTIONS**|**ANSWERS**|**OBJECTIVE**|**FUNTION**|**CONSTRAINT**|
 |-----|---------|-------|---------|-------|----------|
-|1|What Type of machine do you need?|Semi-automatic| | | ||
-|2| | | | | ||
-|3| | | | | ||
-|4 | | | | | ||
-|5 | | | | | ||
-|6| | | | | ||
-|7| | | | | ||
-|8| | | | | ||
-|9| | | | | ||
-|10| | | | | ||
-|11| | | | | ||
+|1|What Type of machine do you need?|Semi-automatic| yes | | ||
+|2|what is budget of your product? |<3000 | | | yes||
+|3|Do you need any indication? | yes| | yes| ||
+|4 |Do you need any extra app based operating system? |yes| |yes | ||
+|5|what size do you prefer? |2cubic feet | | | yes ||
+|6| whether you want portable product or fixed |portable |yes | | ||
+|7|which material do you prefer? |acrylic sheet |yes | | ||
+|8|which colour you want? |black | yes| | ||
+|9|durability of your machine? | 2 years| | | yes||
+|10|how many compartment do you need? | 3| | | yes||
+|11|which type of design you prefer? |square |yes | | ||
