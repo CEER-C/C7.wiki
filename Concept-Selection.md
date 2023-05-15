@@ -1,4 +1,13 @@
-
+## 5.2 objective and weights
+|Objectives|Weightage|
+|----------|---------|
+|safety|8|
+|portability|2|
+|cost|3|
+|Installlation|2|
+|Maintainance|2|
+|Aesthetics|3|
+|Use of Standard parts|3|
 
 
 
